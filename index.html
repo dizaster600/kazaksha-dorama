@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAZAKSHA DORAMA</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#000,#1a0000);
+    color:white;
+    text-align:center;
+}
+
+header{
+    background:black;
+    padding:20px;
+    font-size:28px;
+    color:red;
+    font-weight:bold;
+    box-shadow:0 0 10px red;
+}
+
+.menu{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.button{
+    background:red;
+    padding:15px 25px;
+    margin:10px;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.button:hover{
+    background:#ff3333;
+    transform:scale(1.05);
+}
+
+.section{
+    display:none;
+    padding:20px;
+    animation:fade 0.5s;
+}
+
+@keyframes fade{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+.card{
+    background:#111;
+    margin:15px;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 0 10px red;
+}
+
+a{
+    color:cyan;
+    text-decoration:none;
+}
+
+.whatsapp{
+    background:#25D366;
+    padding:15px;
+    display:inline-block;
+    margin-top:15px;
+    border-radius:10px;
+    color:white;
+    text-decoration:none;
+}
+
+footer{
+    margin-top:30px;
+    padding:15px;
+    background:black;
+    color:gray;
+}
+</style>
+
+</head>
+<body>
+
+<header>KAZAKSHA DORAMA</header>
+
+<div class="menu">
+    <div class="button" onclick="show('dorama')">📺 Дорамалар</div>
+    <div class="button" onclick="show('buy')">💰 Сатып алу</div>
+    <div class="button" onclick="show('telegram')">📱 Telegram</div>
+</div>
+
+<!-- Дорамалар -->
+<div id="dorama" class="section">
+<div class="card">
+<h2>Бастықтың әйелін қыстыртпа болды</h2>
+<p>Бағасын білу үшін сатып алу бөліміне өтіңіз</p>
+</div>
+</div>
+
+<!-- Сатып алу -->
+<div id="buy" class="section">
+<div class="card">
+<p>1. WhatsApp-қа жазыңыз:</p>
+<a class="whatsapp" href="https://wa.me/77071214310">WhatsApp жазу</a>
+<p>2. Дорама атын жіберіңіз, бағасын алады</p>
+<p>3. Ақша аударып чек жібересіз</p>
+<p>4. Telegram жабық каналға қосылады</p>
+</div>
+</div>
+
+<!-- Telegram -->
+<div id="telegram" class="section">
+<div class="card">
+<p>Тегін Дорамалар:</p>
+<a href="https://t.me/free_dramas" target="_blank">Кіру</a>
+</div>
+<div class="card">
+<p>Дорама канал:</p>
+<a href="https://t.me/qazaqshadorama777" target="_blank">Кіру</a>
+</div>
+</div>
+
+<footer>© 2026 KAZAKSHA DORAMA</footer>
+
+<script>
+function show(id){
+    document.getElementById('dorama').style.display='none';
+    document.getElementById('buy').style.display='none';
+    document.getElementById('telegram').style.display='none';
+    document.getElementById(id).style.display='block';
+}
+
+// Авто-redirect TikTok биоға кірген кезде
+window.onload = function(){
+    if(window.location.search.includes('tiktok')){
+        show('dorama');
+    }
+};
+</script>
+
+</body>
+  </html>
