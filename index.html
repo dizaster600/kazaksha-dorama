@@ -6,87 +6,98 @@
 <title>KAZAKSHA DORAMA</title>
 
 <style>
-body{
-    margin:0;
-    font-family: Arial;
-    background: linear-gradient(135deg,#000,#1a0000);
-    color:white;
-    text-align:center;
-}
-
-header{
-    background:black;
-    padding:20px;
-    font-size:28px;
-    color:red;
-    font-weight:bold;
-    box-shadow:0 0 10px red;
-}
-
-.menu{
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    margin-top:20px;
-}
-
-.button{
-    background:red;
-    padding:15px 25px;
-    margin:10px;
-    border-radius:15px;
-    cursor:pointer;
-    font-size:16px;
-    transition:0.3s;
-}
-
-.button:hover{
-    background:#ff3333;
-    transform:scale(1.05);
-}
-
-.section{
-    display:none;
-    padding:20px;
-    animation:fade 0.5s;
-}
-
-@keyframes fade{
-    from{opacity:0;}
-    to{opacity:1;}
-}
-
-.card{
-    background:#111;
-    margin:15px;
-    padding:15px;
-    border-radius:15px;
-    box-shadow:0 0 10px red;
-}
-
-a{
-    color:cyan;
-    text-decoration:none;
-}
-
-.whatsapp{
-    background:#25D366;
-    padding:15px;
-    display:inline-block;
-    margin-top:15px;
-    border-radius:10px;
-    color:white;
-    text-decoration:none;
-}
-
-footer{
-    margin-top:30px;
-    padding:15px;
-    background:black;
-    color:gray;
-}
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #000, #1a0000);
+        color: white;
+        text-align: center;
+    }
+    header {
+        background: black;
+        padding: 20px;
+        font-size: 28px;
+        color: red;
+        font-weight: bold;
+        box-shadow: 0 0 15px red;
+    }
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 20px;
+    }
+    .button {
+        background: red;
+        padding: 15px 25px;
+        margin: 10px;
+        border-radius: 15px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    .button:hover {
+        background: #ff3333;
+        transform: scale(1.05);
+    }
+    .section {
+        display: none;
+        padding: 20px;
+        animation: fade 0.5s;
+    }
+    @keyframes fade {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+    .card {
+        background: #111;
+        margin: 15px;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px red;
+    }
+    .price-tag {
+        font-size: 20px;
+        margin: 15px 0;
+    }
+    .old-price {
+        text-decoration: line-through;
+        color: gray;
+        margin-right: 10px;
+    }
+    .new-price {
+        color: #25D366;
+        font-weight: bold;
+        font-size: 24px;
+    }
+    .whatsapp {
+        background: #25D366;
+        padding: 15px;
+        display: inline-block;
+        margin-top: 15px;
+        border-radius: 10px;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .tg-link {
+        display: block;
+        background: #0088cc;
+        color: white;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    footer {
+        margin-top: 30px;
+        padding: 15px;
+        background: black;
+        color: gray;
+    }
 </style>
-
 </head>
 <body>
 
@@ -98,35 +109,39 @@ footer{
     <div class="button" onclick="show('telegram')">📱 Telegram</div>
 </div>
 
-<!-- Дорамалар -->
-<div id="dorama" class="section">
-<div class="card">
-<h2>Бастықтың әйелін қыстыртпа болды</h2>
-<p>Бағасын білу үшін сатып алу бөліміне өтіңіз</p>
-</div>
+<div id="dorama" class="section" style="display:block;">
+    <div class="card">
+        <h2>Әкеме тиіспе</h2>
+        <div class="price-tag">
+            <span class="old-price">400тг</span> 
+            <span class="new-price">300тг</span>
+        </div>
+        <p>Көру үшін "Сатып алу" бөліміне өтіңіз</p>
+    </div>
 </div>
 
-<!-- Сатып алу -->
 <div id="buy" class="section">
-<div class="card">
-<p>1. WhatsApp-қа жазыңыз:</p>
-<a class="whatsapp" href="https://wa.me/77071214310">WhatsApp жазу</a>
-<p>2. Дорама атын жіберіңіз, бағасын алады</p>
-<p>3. Ақша аударып чек жібересіз</p>
-<p>4. Telegram жабық каналға қосылады</p>
-</div>
+    <div class="card">
+        <p>1. WhatsApp-қа жазыңыз:</p>
+        <a class="whatsapp" href="https://wa.me/77071214310?text=Әкеме тиіспе алғым келеді">WhatsApp жазу</a>
+        
+        <div style="margin-top:20px; padding:10px; border:1px dashed #555; border-radius:10px;">
+            <p style="font-size:13px; color:#aaa;">Егер сілтеме ашпаса, мына нөмірге жазыңыз:</p>
+            <p style="font-size:18px; color:white; font-weight:bold;">77071214310</p>
+        </div>
+        <p>2. Төлем жасап, чек жібересіз</p>
+        <p>3. Telegram жабық каналға қосыласыз</p>
+    </div>
 </div>
 
-<!-- Telegram -->
 <div id="telegram" class="section">
-<div class="card">
-<p>Тегін Дорамалар:</p>
-<a href="https://t.me/free_dramas" target="_blank">Кіру</a>
-</div>
-<div class="card">
-<p>Дорама канал:</p>
-<a href="https://t.me/qazaqshadorama777" target="_blank">Кіру</a>
-</div>
+    <div class="card">
+        <p>Негізгі дорама каналымыз:</p>
+        <a href="https://t.me/qazaqshadorama777" class="tg-link" target="_blank">🔗 Дорама каналға кіру</a>
+        
+        <p style="margin-top:20px;">Тегін дорамалар (архив):</p>
+        <a href="https://t.me/free_dramas" class="tg-link" style="background:#444;" target="_blank">🔗 Тегін каналға кіру</a>
+    </div>
 </div>
 
 <footer>© 2026 KAZAKSHA DORAMA</footer>
@@ -138,14 +153,7 @@ function show(id){
     document.getElementById('telegram').style.display='none';
     document.getElementById(id).style.display='block';
 }
-
-// Авто-redirect TikTok биоға кірген кезде
-window.onload = function(){
-    if(window.location.search.includes('tiktok')){
-        show('dorama');
-    }
-};
 </script>
 
 </body>
-  </html>
+</html>
